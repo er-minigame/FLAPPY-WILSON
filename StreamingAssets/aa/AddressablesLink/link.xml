@@ -53,19 +53,19 @@
     <type fullname="WebLinkButton" preserve="all" />
     <type fullname="WilsonActor" preserve="all" />
     <type fullname="WilsonImageUI" preserve="all" />
-    <type fullname=".LevelSetting" preserve="nothing" serialized="true" />
-    <type fullname=".LocalizationData" preserve="nothing" serialized="true" />
-    <type fullname=".LocalizationKeyValuePair" preserve="nothing" serialized="true" />
-    <type fullname=".Range`1" preserve="nothing" serialized="true" />
-    <type fullname=".HowToPlayPopupUI/TutorialInfo" preserve="nothing" serialized="true" />
-    <type fullname=".SkinRarityInfo" preserve="nothing" serialized="true" />
-    <type fullname=".SkinRarityType" preserve="nothing" serialized="true" />
-    <type fullname=".SkinSetting" preserve="nothing" serialized="true" />
+    <type fullname="LevelSetting" preserve="nothing" serialized="true" />
+    <type fullname="LocalizationData" preserve="nothing" serialized="true" />
+    <type fullname="LocalizationKeyValuePair" preserve="nothing" serialized="true" />
+    <type fullname="Range`1" preserve="nothing" serialized="true" />
+    <type fullname="HowToPlayPopupUI/TutorialInfo" preserve="nothing" serialized="true" />
+    <type fullname="SkinRarityInfo" preserve="nothing" serialized="true" />
+    <type fullname="SkinRarityType" preserve="nothing" serialized="true" />
+    <type fullname="SkinSetting" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.AddressableAssets.AssetReferenceAudioClip" preserve="nothing" serialized="true" />
-    <type fullname=".PreloadScene/IntroTextInfo" preserve="nothing" serialized="true" />
-    <type fullname=".AudioAssetSetting" preserve="nothing" serialized="true" />
-    <type fullname=".RankItem/RankItemOption" preserve="nothing" serialized="true" />
-    <type fullname=".BackgroundOption" preserve="nothing" serialized="true" />
+    <type fullname="PreloadScene/IntroTextInfo" preserve="nothing" serialized="true" />
+    <type fullname="AudioAssetSetting" preserve="nothing" serialized="true" />
+    <type fullname="RankItem/RankItemOption" preserve="nothing" serialized="true" />
+    <type fullname="BackgroundOption" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
     <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
